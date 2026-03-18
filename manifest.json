@@ -2,7 +2,7 @@
   "manifest_version": 2,
   "name": "Git",
   "version": "1.0",
-  "description": "GIT Tool",
+  "description": "GIT Tool v1",
   "permissions": [
     "clipboardRead",
     "clipboardWrite",
